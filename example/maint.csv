@@ -1,0 +1,4 @@
+vehicle_id,date,type,mileage
+V001,2023-09-12,oil_change,168000
+V001,2023-12-02,brake_pads,176400
+V002,2023-11-15,oil_change,88200
