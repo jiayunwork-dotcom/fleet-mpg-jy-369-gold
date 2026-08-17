@@ -35,7 +35,7 @@ func latestMileage(id string, logs []parse.MaintLog) (float64, bool) {
 // A vehicle without maintenance history is not overdue and reports
 // NoHistoryReason. The interval must be positive.
 func Overdue(v parse.Vehicle, logs []parse.MaintLog, intervalKm float64, nowOdo float64) (bool, string, error) {
-	if intervalKm < 0 {
+	if intervalKm <= 0 {
 		return false, "", fmt.Errorf("%w: %g", ErrInvalidInterval, intervalKm)
 	}
 	latest, found := latestMileage(v.ID, logs)
